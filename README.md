@@ -36,7 +36,8 @@ console.log(currentYear(past));
 
 ## :memo: Documentation
 
-### `currentYear(str, d)`
+### `currentYear(str, d)` <sup><small><kbd>function</kbd></small></sup>
+
 Get the current year.
 
 #### Params
